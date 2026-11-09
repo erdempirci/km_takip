@@ -24,8 +24,8 @@ interface Drive {
 }
 
 const DRIVERS: Driver[] = ['Erdem Pirci', 'Erdem Gündüz'];
-const DAILY_KM = 60;
-const CONSUMPTION = 7.5; // 7.5 Lt / 100 KM
+const DAILY_KM = 55;
+const CONSUMPTION = 8.2; // 8.2 Lt / 100 KM
 
 const fmt = (n: number) =>
   new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 1 }).format(n);
@@ -781,7 +781,7 @@ export default function Home() {
 
             <div className="km-panel" style={{ fontSize: 11, color: '#748091', lineHeight: 1.7 }}>
               <ShieldCheck size={16} style={{ display: 'inline', verticalAlign: 'middle', marginRight: 6 }} />
-              Hesaplama Kuralı: Günlük <b>60 KM</b> şirket hakkı düşülür. Kalan kişisel KM, <b>7,5 L / 100 KM</b> tüketim kuralı ile Litreye dönüştürülür. Depoya cebinizden aldığınız her Litre yakıt kişisel KM borcunuzdan eksiltilir.
+              Hesaplama Kuralı: Günlük <b>55 KM</b> şirket hakkı düşülür. Kalan kişisel KM, <b>8,2 L / 100 KM</b> tüketim kuralı ile Litreye dönüştürülür. Depoya cebinizden aldığınız her Litre yakıt kişisel KM borcunuzdan eksiltilir.
             </div>
           </section>
         )}
