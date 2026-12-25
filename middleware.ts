@@ -18,5 +18,5 @@ export async function middleware(req: NextRequest) {
 
 export const config = {
   // /giris dışındaki her şey korunur, _next/static dosyaları dahil.
-  matcher: ['/((?!giris$|giris/).*)'],
+  matcher: ['/((?!giris).*)'],
 };
